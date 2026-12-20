@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/lamimegersa/Leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0036-valid-sudoku](https://github.com/lamimegersa/Leetcode-solutions/tree/master/0036-valid-sudoku) |
 | [0066-plus-one](https://github.com/lamimegersa/Leetcode-solutions/tree/master/0066-plus-one) |
+| [2104-sum-of-subarray-ranges](https://github.com/lamimegersa/Leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/lamimegersa/Leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/lamimegersa/Leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/lamimegersa/Leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -58,4 +60,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/lamimegersa/Leetcode-solutions/tree/master/0070-climbing-stairs) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/lamimegersa/Leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
