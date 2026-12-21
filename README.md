@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/lamimegersa/Leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/lamimegersa/Leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Stack
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/lamimegersa/Leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/lamimegersa/Leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/lamimegersa/Leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Memoization
 |  |
